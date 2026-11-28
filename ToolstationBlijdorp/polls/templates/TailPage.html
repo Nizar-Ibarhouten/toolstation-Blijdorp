@@ -13,12 +13,24 @@
   <div class="divLogo">
     <h1>Toolstation</h1>
   </div>
+  <ul >
+  <li><a href="#home">Home</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#about">About</a></li>
+ </ul>
 
-  <div class="div22">
+  <ul >    
+      <p id="productsName"></p>   
+      <p id="productsPrice"></p>  
+      <p id="productsWeight"></p>
+</ul>
+
+  <!-- <div class="div22">
     <div class="div234">
       <i class="fa-solid fa-circle-exclamation  fa-2x"></i>
     </div>
-  </div>
+  </div> -->
   <br>
 <form >
   {% csrf_token %}
@@ -29,11 +41,7 @@
 
 
 <!-- <button onclick="getProducts()">click</button> -->
-<ul >    
-<p id="productsName"></p>   
- <p id="productsPrice"></p>  
-  <p id="productsWeight"></p>
-</ul>
+
 
 <p  id="inputValue"></p>
 
@@ -42,6 +50,7 @@
 <p id="test"></p>
 
 <!-- <p id="count" style="font-size:40px;">0</p> -->
+ 
 
 <script lang="Javascript">
 
