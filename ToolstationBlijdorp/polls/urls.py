@@ -19,5 +19,8 @@ urlpatterns = [
   path("products",views.return_products,name="mid2"),
   path("storeProduct", views.store_product,name="storeProduct"),
   path("images", views.upload_file,name="images"),
-  path("uploadImage", views.image_func,name="uploadImage")
+  path("uploadImage", views.image_func,name="uploadImage"),
+  path("Klant", views.Klant_func,name="Klant"),
+  path("Bezorging", views.Bezorging_func,name="Bezorging"),
+  path("Betaling", views.Betaling_func,name="Betaling")
 ]

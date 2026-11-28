@@ -83,21 +83,25 @@ ul {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background-color: #333333;
+  background-color: rgb(5, 161, 251);
 }
 
 ul li {
   float: left;
+  padding-right: 200px;
+
 }
 
 ul li a {
   display: block;
   color: white;
   text-align: center;
-  padding: 14px 16px;
+  padding: 40px 10px;
+  padding-right: 60px;
   text-decoration: none;
+  
 }
 
 ul li a:hover {
-  background-color: #111111;
+  background-color: rgb(14, 93, 138);
 }

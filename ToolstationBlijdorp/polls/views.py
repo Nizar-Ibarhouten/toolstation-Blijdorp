@@ -165,6 +165,21 @@ def Tail_Page(request):
 
     return render(request, "TailPage.html",{'toolimages' : Tool_images})
 
+
+
 def image_func(request):
 
     return render(request,"images.html")
+
+
+def Klant_func(request):
+
+    return render(request,"Klant.html")
+
+def Bezorging_func(request):
+
+    return render(request,"Bezorging.html")
+
+def Betaling_func(request):
+
+    return render(request,"Betaling.html")
